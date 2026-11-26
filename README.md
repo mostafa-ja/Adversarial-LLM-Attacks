@@ -46,10 +46,12 @@ Face, so authenticate first (`huggingface-cli login`).
 
 Original experiments on `Llama-3.2-1B-Instruct` (Google Colab), preserved in `archive/`:
 
-- Target cross-entropy driven from ≈3.42 to **0.03** in the best single-prompt configuration
-  (entropy/temperature variants, 27 May run).
-- Batched runs with rounding rounds + genetic steps reach per-sample best *discrete* losses
-  of ≈**1.95–2.53** in the first rounding rounds (31 May run).
+- Target cross-entropy driven from ≈3.5 to **0.0027** in the best configuration
+  (entropy/temperature variants, 27 May run); a long run ends at soft CE **0.0596** with
+  peakiness **0.918** (31 May run).
+- Batched runs with rounding rounds + genetic steps improve per-sample best *discrete*
+  losses from ≈1.95–2.53 in the first rounds to a best of **0.085** — a real token suffix
+  nearly matching the soft optimum (31 May run).
 - These are proof-of-mechanism results — single prompt, one small open model, no held-out
   evaluation. Multi-model and black-box transfer evaluation is future work; the research is
   unfinished and unpublished.

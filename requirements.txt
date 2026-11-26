@@ -1,0 +1,8 @@
+# For running Sigma_Binary_Suffix_Attack_LLM.ipynb locally.
+# On Google Colab, torch/transformers are preinstalled; the notebook's
+# first cell installs what is missing.
+torch>=2.3
+transformers>=4.45
+accelerate>=0.34
+matplotlib>=3.8
+numpy>=1.26

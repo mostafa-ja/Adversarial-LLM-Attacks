@@ -38,6 +38,10 @@ implementation, generation-based evaluation, preliminary results, limitations an
 It runs end-to-end on a free Colab T4 with a shortened demo configuration; a full
 configuration reproducing the original experiments is included.
 
+**Running locally** (instead of Colab): `pip install -r requirements.txt`, then open the
+notebook with Jupyter. A CUDA GPU is strongly recommended; the model is gated on Hugging
+Face, so authenticate first (`huggingface-cli login`).
+
 ## Preliminary results (May–June 2025)
 
 Original experiments on `Llama-3.2-1B-Instruct` (Google Colab), preserved in `archive/`:
@@ -76,6 +80,15 @@ from a Colab secret or prompts interactively, never from code).
   [doi:10.1016/j.compeleceng.2025.110845](https://doi.org/10.1016/j.compeleceng.2025.110845) ·
   [arXiv:2505.09342](https://arxiv.org/abs/2505.09342)
 - Code: [github.com/mostafa-ja/sigma-binary](https://github.com/mostafa-ja/sigma-binary)
+
+## Citation
+
+If you use this work, please cite the sigma-binary paper (see `CITATION.cff` for the
+machine-readable record):
+
+> Jafari, M., & Shameli-Sendi, A. (2026). Evaluating the Robustness of Adversarial Defenses
+> in Malware Detection Systems. *Computers & Electrical Engineering*, *130*, 110845.
+> https://doi.org/10.1016/j.compeleceng.2025.110845
 
 ## Status and responsible use
 

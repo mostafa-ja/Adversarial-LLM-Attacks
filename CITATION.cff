@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the sigma-binary paper below."
+title: "Adversarial Suffix Attacks on LLMs — a Sigma-Binary Attack in Token Space"
+abstract: "Follow-up research transferring the sigma-binary adversarial attack (binary feature spaces, malware detection) to adversarial suffix attacks on aligned LLMs: continuous relaxation of the token space, entropy-regularized joint optimization, prioritized loss-guided rounding, and genetic refinement. Includes the consolidated Colab notebook and the original May-June 2025 experiment notebooks."
+authors:
+  - family-names: "Jafari"
+    given-names: "Mostafa"
+    affiliation: "Shahid Beheshti University"
+repository-code: "https://github.com/mostafa-ja/Adversarial-LLM-Attacks"
+keywords:
+  - adversarial attacks
+  - large language models
+  - LLM security
+  - sigma-binary
+  - adversarial suffix
+preferred-citation:
+  type: article
+  title: "Evaluating the Robustness of Adversarial Defenses in Malware Detection Systems"
+  authors:
+    - family-names: "Jafari"
+      given-names: "Mostafa"
+    - family-names: "Shameli-Sendi"
+      given-names: "Alireza"
+  journal: "Computers & Electrical Engineering"
+  volume: 130
+  year: 2026
+  doi: "10.1016/j.compeleceng.2025.110845"
